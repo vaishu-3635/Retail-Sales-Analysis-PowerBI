@@ -1,11 +1,11 @@
 # Retail Sales Analysis Dashboard | Power BI
 
-This repository contains a three-page interactive retail sales report built in Microsoft Power BI.
+This repository showcases a three-page interactive retail sales report created with Microsoft Power BI.
 
 ## Dashboard pages
 
 ### 1. Retail Sales Dashboard
-The overview includes Category, Year, Month, and City slicers; KPI cards for Total Sales, Profit Margin, Total Profit, Total Orders, Total Customers, and Total Quantity Sold; and visuals for sales/profit analysis, monthly sales trends, and regional performance.
+The overview page includes Category, Year, Month, and City filters; KPI cards for Total Sales, Profit Margin, Total Profit, Total Orders, Total Customers, and Total Quantity Sold; and charts for sales and profit analysis, monthly sales trends, and regional performance.
 
 ### 2. Product Performance
 This page presents category-wise sales, sub-category performance, the top 10 products, and product profitability analysis.
@@ -13,20 +13,17 @@ This page presents category-wise sales, sub-category performance, the top 10 pro
 ### 3. Customer and Regional Analysis
 This page presents customer segment analysis, state-wise sales, customer performance, and return analysis.
 
-## Tools
+## Tool
 - Microsoft Power BI
 
-## Files
-- `Retail_Sales_Dashboard.pbix` — Power BI report file
-- `screenshots/` — screenshots of the three report pages
-
-## View the report
-Download the PBIX file and open it in Power BI Desktop to interact with the report pages, slicers, and visualizations.
+## Project file
+- `Retail_Sales_Dashboard.pbix` — the Power BI report file. Upload this file to the repository root to make it available for download.
 
 ## Dashboard preview
-![Retail sales overview](screenshots/01-retail-sales-overview.webp)
-![Product performance](screenshots/02-product-performance.webp)
-![Customer and regional analysis](screenshots/03-customer-regional-analysis.webp)
+![Retail sales dashboard preview](screenshots/dashboard-preview.webp)
 
-## Project note
-The KPI values and visual labels shown in the screenshots are those displayed in the supplied report. This README describes visible report content and does not assume undocumented data-cleaning or DAX techniques.
+## How to view
+After the PBIX file is uploaded, download it from the repository and open it with Power BI Desktop to interact with the report pages and filters.
+
+## Note
+The page descriptions and KPI names above reflect the supplied dashboard screenshots. This README does not claim specific data-cleaning, DAX, or modelling techniques that are not documented in the supplied materials.
